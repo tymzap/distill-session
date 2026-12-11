@@ -1,0 +1,14 @@
+{
+  "name": "@tymzap/distill-session",
+  "version": "0.1.0",
+  "description": "Skill for distilling agent conversations into durable project context.",
+  "homepage": "https://github.com/tymzap/distill-session#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tymzap/distill-session.git"
+  },
+  "license": "MIT",
+  "author": "Tymek Zapała <tymzap@gmail.com>",
+  "files": ["skills", "README.md"],
+  "publishConfig": { "access": "public" }
+}
